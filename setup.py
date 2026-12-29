@@ -53,9 +53,9 @@ setup(
     name="cuda_ml_kernels",
     version="0.1.0",
     description="GPU-accelerated ML kernels in CUDA with PyTorch C++ extension bindings",
-    author="San Vo",
-    author_email="san.vo@mail.utoronto.ca",
-    url="https://github.com/svn05/cuda-ml-kernels",
+    author="Gaurav Singh",
+    author_email="gs1447005@gmail.com",
+    url="https://github.com/Gauravkachwaha/kernals",
     packages=find_packages(),
     ext_modules=[
         CUDAExtension(
